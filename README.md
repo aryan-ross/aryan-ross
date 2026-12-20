@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Aryan Patil
 
-<!--
-**aryan-ross/aryan-ross** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year B.Tech student in Electronics and Telecommunication Engineering at Pillai College of Engineering, Mumbai, building towards a career in cybersecurity and computer networking.
 
-Here are some ideas to get you started:
+## What I'm working with
+- Cisco Packet Tracer and TCP/IP networking
+- Python, Java, C and Embedded C
+- Embedded systems and IoT with ESP32
+- Keil uVision, Proteus and Multisim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Network Security and Attack Prevention Using ACLs
+- Smart Child Safety Wearable Band
+- 8051 Reflex Game
+- Freelancer Project Management System
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/aryan-patil-1b1b66444/
+- Instagram: https://www.instagram.com/_.aryyyann_/
+
+Open to internships and collaborations in networking, cybersecurity and embedded systems.
